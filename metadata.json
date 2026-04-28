@@ -1,0 +1,6 @@
+{
+  "name": "CrisisBridge",
+  "description": "High-fidelity emergency response and crisis coordination platform for the hospitality industry.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["real-time coordination", "emergency-response"]
+}
